@@ -1,0 +1,224 @@
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins';
+
+}
+.body{
+    background-color: rgb(174, 1, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.imagelogo{
+    height: 52px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    background-color: rgb(255, 162, 0,1.5);
+    backdrop-filter: blur(50px);
+    border-bottom:2px rgba(255,255,255,0.2); 
+    padding: 2px 2px;
+    gap: 10px;
+    border-radius: 60px;
+    
+}
+.links a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    margin-left: 20px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 3px 10px;
+    font-weight: bold;
+}
+.links{
+display: flex;
+align-items: center;
+margin-right: 30px;
+
+}
+.navlogo{
+    margin-left: 20px;
+}
+.links a:hover{
+    transition: all 0.30s ease-in-out; 
+    background-color: lab(100% 0.01 -0.01);
+    color: rgb(255, 0, 51);
+}
+.heading{
+    text-align: center;
+    color: white;
+    margin-top: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.container{
+    display: flex;
+    gap: calc(20px);
+    padding-left: 25px;
+}
+.heroimage{
+ 
+gap: 20px;
+background-color: white;
+padding: 15px;
+border-radius: 20px;
+align-self: self-start;
+text-align: center  ;
+
+}
+.heroimage img{
+    height: 460px;
+    width: 580px;
+    border-radius: 20px;
+    
+}
+.photo{
+    height: 180px;
+    width: 260px;
+
+}
+.pic{
+    background-color: aliceblue;
+    padding: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    border-radius: 20px; 
+}
+.page2 h1{
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+
+}
+.posters{
+
+margin-top: 20px;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+text-align: center;
+}
+.posters img{
+    height: 220px;
+    width: 300px;
+}
+.poster1{
+    background-color:white;
+    padding-bottom: 40px;
+
+}
+.poster2{
+    background-color:white;
+    padding-bottom: 40px;
+
+}
+.poster3{   
+    background-color:white;
+    padding-bottom: 40px;
+    
+}
+.posters a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
+.posters button{
+    margin-top: 10px;
+    padding: 8px 15px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.posters button:hover{
+    background-color: rgb(255, 102, 102);
+    transition: all 0.3s ease-in-out;
+}
+.pic h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.pic p{
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 10px;
+}
+.pic button{
+    padding: 8px 15px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;;
+}
+.pic button:hover{
+    background-color: rgb(255, 102, 102);
+    transition: all 0.3s ease-in-out;
+}
+.footer{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin-top: 50px;
+    height: 300px;
+    background-color: rgba(255,255,255,0.8);
+}
+.footer img{
+    height: 60px;
+    width: 60px;
+}
+.inboxelements{
+    display: flex;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    gap: calc(30px);
+}
+.box1 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.box2 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.box3 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.box4 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.findkfc{
+    display: flex;
+}
+.findkfc a{
+    text-align: center;
+    color: rgb(174, 1, 1);
+}
+.findkfc img{
+    height: 17px;
+    width: 14px;
+    margin-right: 10px;
+    margin-top: 3px;
+}
+.logos{
+    display:grid;
+    gap: calc(20px);
+   
+}
+.logos img{
+    background-color: black;
+    height: 40px;
+    width: 120px;
+}
